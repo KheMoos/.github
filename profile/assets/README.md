@@ -5,8 +5,8 @@ Generated with the built-in ImageGen tool from the owner's GitHub avatar and the
 - `khemoos-avatar-v1.png`: approved combined square artwork.
 - `khemoos-avatar-v1.jpg`: same artwork exported as JPEG for GitHub's avatar upload size limit.
 - `khemoos-banner-v1.png`: approved panoramic organization profile banner.
-- [Khe whale icon](https://github.com/KheMoos/Khe/blob/main/docs/assets/khe-whale-v1.png): rendering engine identity.
-- [Moo moon icon](https://github.com/KheMoos/Moo/blob/main/docs/assets/moo-moon-v1.png): general physics engine identity.
+- [Khe whale icon](https://github.com/KheMoos/khe/blob/main/docs/assets/khe-whale-v1.png): rendering engine identity.
+- [Moo moon icon](https://github.com/KheMoos/moo/blob/main/docs/assets/moo-moon-v1.png): general physics engine identity.
 
 ## Khe icon generation prompt
 

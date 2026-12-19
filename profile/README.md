@@ -6,9 +6,9 @@
 
 KheMoos develops Rust rendering and general physics engines for real-world simulation.
 
-| [Khe · Rendering engine](https://github.com/KheMoos/Khe) | [Moo · General physics engine](https://github.com/KheMoos/Moo) |
+| [Khe · Rendering engine](https://github.com/KheMoos/khe) | [Moo · General physics engine](https://github.com/KheMoos/moo) |
 | :---: | :---: |
-| <a href="https://github.com/KheMoos/Khe"><img src="https://raw.githubusercontent.com/KheMoos/Khe/main/docs/assets/khe-whale-v1.png" alt="Khe icon" width="160"></a> | <a href="https://github.com/KheMoos/Moo"><img src="https://raw.githubusercontent.com/KheMoos/Moo/main/docs/assets/moo-moon-v1.png" alt="Moo icon" width="160"></a> |
+| <a href="https://github.com/KheMoos/khe"><img src="https://raw.githubusercontent.com/KheMoos/khe/main/docs/assets/khe-whale-v1.png" alt="Khe icon" width="160"></a> | <a href="https://github.com/KheMoos/moo"><img src="https://raw.githubusercontent.com/KheMoos/moo/main/docs/assets/moo-moon-v1.png" alt="Moo icon" width="160"></a> |
 | Rendering, materials, lighting, and scientific visualization. | Physical state, laws, materials, constraints, and solvers. |
 
 Moo's intended scope includes rigid bodies, fluids, deformable solids, thermal systems, and their interactions. Khe makes those worlds visible through its rendering engine and interactive viewer.
@@ -17,4 +17,4 @@ Moo's intended scope includes rigid bodies, fluids, deformable solids, thermal s
 
 Both engines are in early development. Physical accuracy, rendering fidelity, and throughput are goals demonstrated through tests and benchmarks as the engines mature.
 
-**Development priority:** establish Moo's correctness, physical validation, and reliable bulk execution first, then expand Khe rendering against a stable interface. The intended architecture keeps both engine cores independent, with a viewer/adapter connecting them. [Architecture and work order](https://github.com/KheMoos/Moo/blob/main/docs/ARCHITECTURE.md).
+**Development priority:** establish Moo's correctness, physical validation, and reliable bulk execution first, then expand Khe rendering against a stable interface. The intended architecture keeps both engine cores independent, with a viewer/adapter connecting them. [Architecture and work order](https://github.com/KheMoos/moo/blob/main/docs/ARCHITECTURE.md).
