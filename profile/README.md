@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KheMoos/.github/main/profile/assets/khemoos-banner-v1.png" alt="A friendly blue whale swimming toward a golden crescent moon among soft watercolor stars" width="100%">
+  <img src="https://raw.githubusercontent.com/KheMoos/.github/main/profile/assets/khemoos-banner-v2.png" alt="A friendly blue whale swimming toward a golden crescent moon among soft watercolor stars" width="100%">
 </p>
 
 # KheMoos
@@ -8,7 +8,7 @@ KheMoos develops Rust rendering and general physics engines for real-world simul
 
 | [Khe · Rendering engine](https://github.com/KheMoos/khe) | [Moo · General physics engine](https://github.com/KheMoos/moo) |
 | :---: | :---: |
-| <a href="https://github.com/KheMoos/khe"><img src="https://raw.githubusercontent.com/KheMoos/khe/main/docs/assets/khe-whale-v1.png" alt="Khe icon" width="160"></a> | <a href="https://github.com/KheMoos/moo"><img src="https://raw.githubusercontent.com/KheMoos/moo/main/docs/assets/moo-moon-v1.png" alt="Moo icon" width="160"></a> |
+| <a href="https://github.com/KheMoos/khe"><img src="https://raw.githubusercontent.com/KheMoos/khe/main/docs/assets/khe-whale-v2.png" alt="Khe icon" width="160"></a> | <a href="https://github.com/KheMoos/moo"><img src="https://raw.githubusercontent.com/KheMoos/moo/main/docs/assets/moo-moon-v2.png" alt="Moo icon" width="160"></a> |
 | Rendering, materials, lighting, and scientific visualization. | Physical state, laws, materials, constraints, and solvers. |
 
 Moo's intended scope includes rigid bodies, fluids, deformable solids, thermal systems, and their interactions. Khe makes those worlds visible through its rendering engine and interactive viewer.
